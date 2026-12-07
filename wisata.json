@@ -140,7 +140,7 @@
     "nama": "Pantai Carocok",
     "kategori": "Pantai",
     "kota": "Pesisir Selatan",
-    "deskripsi": "Pantai di Painan dengan jembatan menuju pulau kecil dan bukit untuk melihat pemandangan laut.",
+    "deskripsi": "Pantai di Painan dengan jembatan menuju Pulau Cingkuak dan air laut yang jernih.",
     "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-carocok.jpg"
   },
   {
@@ -160,5 +160,113 @@
     "kota": "Kepulauan Mentawai",
     "deskripsi": "Gugusan pulau dengan ombak yang terkenal di kalangan peselancar dan budaya asli suku Mentawai.",
     "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/mentawai.jpg"
+  },
+  {
+    "id": 19,
+    "slug": "benteng-fort-de-kock",
+    "nama": "Benteng Fort de Kock",
+    "kategori": "Sejarah",
+    "kota": "Bukittinggi",
+    "deskripsi": "Benteng peninggalan Belanda di atas bukit, terhubung dengan Jembatan Limpapeh ke kawasan kebun binatang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/benteng-fort-de-kock.jpg"
+  },
+  {
+    "id": 20,
+    "slug": "air-terjun-lembah-anai",
+    "nama": "Air Terjun Lembah Anai",
+    "kategori": "Alam",
+    "kota": "Tanah Datar",
+    "deskripsi": "Air terjun di tepi jalan raya Padang–Bukittinggi yang sering jadi tempat singgah para pelancong.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/air-terjun-lembah-anai.jpg"
+  },
+  {
+    "id": 21,
+    "slug": "nagari-pariangan",
+    "nama": "Nagari Pariangan",
+    "kategori": "Budaya",
+    "kota": "Tanah Datar",
+    "deskripsi": "Nagari di lereng Gunung Marapi yang dikenal sebagai nagari tertua Minangkabau dan salah satu desa terindah di dunia.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/nagari-pariangan.jpg"
+  },
+  {
+    "id": 22,
+    "slug": "masjid-tuo-kayu-jao",
+    "nama": "Masjid Tuo Kayu Jao",
+    "kategori": "Religi",
+    "kota": "Solok",
+    "deskripsi": "Masjid kayu beratap ijuk bertingkat, salah satu masjid tertua di Sumatera Barat.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/masjid-tuo-kayu-jao.jpg"
+  },
+  {
+    "id": 23,
+    "slug": "museum-adityawarman",
+    "nama": "Museum Adityawarman",
+    "kategori": "Budaya",
+    "kota": "Padang",
+    "deskripsi": "Museum provinsi berbentuk rumah gadang yang menyimpan koleksi budaya dan sejarah Minangkabau.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/museum-adityawarman.jpg"
+  },
+  {
+    "id": 24,
+    "slug": "kota-tua-padang",
+    "nama": "Kota Tua Padang",
+    "kategori": "Sejarah",
+    "kota": "Padang",
+    "deskripsi": "Kawasan bangunan lama era kolonial di sekitar muara Batang Arau.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/kota-tua-padang.jpg"
+  },
+  {
+    "id": 25,
+    "slug": "pantai-nirwana",
+    "nama": "Pantai Nirwana",
+    "kategori": "Pantai",
+    "kota": "Padang",
+    "deskripsi": "Pantai berair tenang di selatan Kota Padang, cocok untuk bersantai dan bermain air.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-nirwana.jpg"
+  },
+  {
+    "id": 26,
+    "slug": "pantai-pasir-jambak",
+    "nama": "Pantai Pasir Jambak",
+    "kategori": "Pantai",
+    "kota": "Padang",
+    "deskripsi": "Pantai berpasir putih dengan deretan pohon cemara di bagian utara Kota Padang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-pasir-jambak.jpg"
+  },
+  {
+    "id": 27,
+    "slug": "pantai-gandoriah",
+    "nama": "Pantai Gandoriah",
+    "kategori": "Pantai",
+    "kota": "Pariaman",
+    "deskripsi": "Pantai di pusat Kota Pariaman yang menjadi lokasi puncak perayaan Tabuik.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-gandoriah.jpg"
+  },
+  {
+    "id": 28,
+    "slug": "pulau-angso-duo",
+    "nama": "Pulau Angso Duo",
+    "kategori": "Pantai",
+    "kota": "Pariaman",
+    "deskripsi": "Pulau kecil berpasir putih yang bisa dicapai dengan perahu dari pantai Pariaman.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pulau-angso-duo.jpg"
+  },
+  {
+    "id": 29,
+    "slug": "bukit-langkisau",
+    "nama": "Bukit Langkisau",
+    "kategori": "Alam",
+    "kota": "Pesisir Selatan",
+    "deskripsi": "Bukit di Painan yang jadi lokasi paralayang dengan pemandangan laut dan kota dari ketinggian.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/bukit-langkisau.jpg"
+  },
+  {
+    "id": 30,
+    "slug": "lubang-mbah-soero",
+    "nama": "Lubang Mbah Soero",
+    "kategori": "Sejarah",
+    "kota": "Sawahlunto",
+    "deskripsi": "Terowongan bekas tambang batu bara zaman Belanda yang kini dibuka untuk pengunjung.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/lubang-mbah-soero.jpg"
   }
 ]
