@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "slug": "jam-gadang",
+    "nama": "Jam Gadang",
+    "kategori": "Sejarah",
+    "kota": "Bukittinggi",
+    "deskripsi": "Menara jam ikon Kota Bukittinggi dengan atap bergonjong khas Minangkabau, berdiri di tengah taman kota.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/jam-gadang.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "ngarai-sianok",
+    "nama": "Ngarai Sianok",
+    "kategori": "Alam",
+    "kota": "Bukittinggi",
+    "deskripsi": "Lembah curam dengan dinding tebing tinggi dan sungai di dasarnya, terlihat jelas dari Taman Panorama.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/ngarai-sianok.jpg"
+  },
+  {
+    "id": 3,
+    "slug": "lobang-jepang",
+    "nama": "Lobang Jepang",
+    "kategori": "Sejarah",
+    "kota": "Bukittinggi",
+    "deskripsi": "Terowongan pertahanan peninggalan masa pendudukan Jepang yang digali di bawah kawasan Ngarai Sianok.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/lobang-jepang.jpg"
+  },
+  {
+    "id": 4,
+    "slug": "istano-basa-pagaruyung",
+    "nama": "Istano Basa Pagaruyung",
+    "kategori": "Budaya",
+    "kota": "Tanah Datar",
+    "deskripsi": "Replika istana Kerajaan Pagaruyung dengan arsitektur rumah gadang dan ukiran khas Minangkabau.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/istano-basa-pagaruyung.jpg"
+  },
+  {
+    "id": 5,
+    "slug": "danau-maninjau",
+    "nama": "Danau Maninjau",
+    "kategori": "Danau",
+    "kota": "Agam",
+    "deskripsi": "Danau vulkanik yang bisa dinikmati dari ketinggian lewat jalan berkelok Kelok 44.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/danau-maninjau.jpg"
+  },
+  {
+    "id": 6,
+    "slug": "danau-singkarak",
+    "nama": "Danau Singkarak",
+    "kategori": "Danau",
+    "kota": "Solok",
+    "deskripsi": "Danau terluas di Sumatera Barat, dikenal dengan ikan bilih dan pemandangan di sepanjang jalan lintasnya.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/danau-singkarak.jpg"
+  },
+  {
+    "id": 7,
+    "slug": "danau-kembar",
+    "nama": "Danau Kembar",
+    "kategori": "Danau",
+    "kota": "Solok",
+    "deskripsi": "Dua danau berdampingan, Danau Di Atas dan Danau Di Bawah, di dataran tinggi Alahan Panjang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/danau-kembar.jpg"
+  },
+  {
+    "id": 8,
+    "slug": "lembah-harau",
+    "nama": "Lembah Harau",
+    "kategori": "Alam",
+    "kota": "Lima Puluh Kota",
+    "deskripsi": "Lembah dengan tebing granit menjulang dan beberapa air terjun, cocok untuk wisata alam dan panjat tebing.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/lembah-harau.jpg"
+  },
+  {
+    "id": 9,
+    "slug": "kelok-9",
+    "nama": "Kelok Sembilan",
+    "kategori": "Alam",
+    "kota": "Lima Puluh Kota",
+    "deskripsi": "Jembatan layang berkelok di jalur Sumatera Barat–Riau yang dikelilingi perbukitan hijau.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/kelok-9.jpg"
+  },
+  {
+    "id": 10,
+    "slug": "puncak-lawang",
+    "nama": "Puncak Lawang",
+    "kategori": "Alam",
+    "kota": "Agam",
+    "deskripsi": "Bukit di atas Danau Maninjau yang populer untuk melihat matahari terbit dan olahraga paralayang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/puncak-lawang.jpg"
+  },
+  {
+    "id": 11,
+    "slug": "pantai-air-manis",
+    "nama": "Pantai Air Manis",
+    "kategori": "Pantai",
+    "kota": "Padang",
+    "deskripsi": "Pantai yang terkenal dengan batu berbentuk manusia dari legenda Malin Kundang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-air-manis.jpg"
+  },
+  {
+    "id": 12,
+    "slug": "pantai-padang",
+    "nama": "Pantai Padang",
+    "kategori": "Pantai",
+    "kota": "Padang",
+    "deskripsi": "Pantai di tengah kota yang ramai dikunjungi saat sore untuk menikmati matahari terbenam.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-padang.jpg"
+  },
+  {
+    "id": 13,
+    "slug": "jembatan-siti-nurbaya",
+    "nama": "Jembatan Siti Nurbaya",
+    "kategori": "Sejarah",
+    "kota": "Padang",
+    "deskripsi": "Jembatan di atas Sungai Batang Arau yang ramai pada malam hari, dekat kawasan kota tua Padang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/jembatan-siti-nurbaya.jpg"
+  },
+  {
+    "id": 14,
+    "slug": "masjid-raya-sumbar",
+    "nama": "Masjid Raya Sumatera Barat",
+    "kategori": "Religi",
+    "kota": "Padang",
+    "deskripsi": "Masjid dengan atap bergonjong modern tanpa kubah, salah satu ikon arsitektur Kota Padang.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/masjid-raya-sumbar.jpg"
+  },
+  {
+    "id": 15,
+    "slug": "kawasan-mandeh",
+    "nama": "Kawasan Mandeh",
+    "kategori": "Pantai",
+    "kota": "Pesisir Selatan",
+    "deskripsi": "Kawasan teluk dengan pulau-pulau kecil dan air laut tenang, sering dijuluki Raja Ampat-nya Sumatera.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/kawasan-mandeh.jpg"
+  },
+  {
+    "id": 16,
+    "slug": "pantai-carocok",
+    "nama": "Pantai Carocok",
+    "kategori": "Pantai",
+    "kota": "Pesisir Selatan",
+    "deskripsi": "Pantai di Painan dengan jembatan menuju pulau kecil dan bukit untuk melihat pemandangan laut.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/pantai-carocok.jpg"
+  },
+  {
+    "id": 17,
+    "slug": "gudang-ransum",
+    "nama": "Museum Gudang Ransum",
+    "kategori": "Sejarah",
+    "kota": "Sawahlunto",
+    "deskripsi": "Bekas dapur umum pekerja tambang batu bara zaman Belanda yang kini menjadi museum.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/gudang-ransum.jpg"
+  },
+  {
+    "id": 18,
+    "slug": "mentawai",
+    "nama": "Kepulauan Mentawai",
+    "kategori": "Pantai",
+    "kota": "Kepulauan Mentawai",
+    "deskripsi": "Gugusan pulau dengan ombak yang terkenal di kalangan peselancar dan budaya asli suku Mentawai.",
+    "gambar": "https://raw.githubusercontent.com/ArkanUbaidillah/jelajahsumbar-api/main/images/mentawai.jpg"
+  }
+]
